@@ -20,9 +20,13 @@ Download : [here](https://github.com/shlifedev/UnityGoogleSheet/releases) 를 �
 ![](https://i.imgur.com/UQvXAeE.png)
 
 
-## 2.Deploy Setting
-이후, 상단 탭에서 **Publish-Deploy as Web app..** 버튼을 눌러 웹 앱을 공개합니다.  
-![](https://i.imgur.com/EaGlet1.png)
+## 2.Deploy Setting 
+
+
+  이후, 상단 탭에서 **Publish-Deploy as Web app..** 버튼을 눌러 웹 앱을 공개합니다.  
+ ![](https://i.imgur.com/EaGlet1.png)
+
+
 ------------------------
 
 
