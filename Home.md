@@ -1,1 +1,14 @@
-Welcome to the UnityGoogleSheet wiki!
+제로구글시트는 게임 데이터를 테이블 형상으로 관리하는데에 있어 강력하고 유연한 도구입니다.    
+프로그래머는 데이터 타입에 제약받지 않고 시트를 구성할 수 있습니다.
+
+
+
+제로구글시트를 사용하는 방법은 크게 어렵지 않지만 구글스크립트 및 구글드라이브에 대한 설정과 이해가 필요하기 때문에  
+간단한 가이드 라인 문서를 제공합니다.
+
+
+
+[Setup-Guide](https://github.com/shlifedev/UnityGoogleSheet/wiki/Setup-Guide) 
+
+
+사용 중 발견된 버그나 문제가 있다면 Issue에 등록해주십시오. 감사합니다.
