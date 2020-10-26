@@ -11,7 +11,7 @@
 
 
 
-설치 가이드 : [here](https://github.com/shlifedev/UnityGoogleSheet/wiki/Setup-Guide) 
+[Setup-Guide](https://github.com/shlifedev/UnityGoogleSheet/wiki/Setup-Guide) 
 
 
 사용 중 발견된 버그나 문제가 있다면 Issue에 등록해주십시오. 감사합니다.
