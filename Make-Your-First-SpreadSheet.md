@@ -53,7 +53,7 @@
 
 ..etc all c# default type support
 
-## 유니티에 데이터 불러오기
+## 3.유니티에 데이터 불러오기
 
  매니저 윈도우에서 **Generate** 버튼을 눌러서 구글 시트로부터 코드와 데이터를 유니티에 생성할 수 있습니다.  
  ![](https://i.imgur.com/VY7AZLC.png)
