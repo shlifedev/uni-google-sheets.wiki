@@ -7,6 +7,10 @@ UnityGoogleSheet를 사용하는 방법은 크게 어렵지 않지만 구글스�
 구글드라이브에 대한 설정과 이해가 필요하기 때문에 간단한 가이드 라인 문서를 제공합니다.
 
 
+
+[Setup-Guide](https://github.com/shlifedev/UnityGoogleSheet/wiki/Setup-Guide) 
+사용 중 발견된 버그나 문제가 있다면 Issue에 등록해주십시오. 감사합니다.
+
 # FAQ
 
 **Q:** 에셋스토에서는 유료입니다. 깃허브 소스코드는 모든 사용자에게 무료입니까?
@@ -58,9 +62,4 @@ UnityGoogleSheet를 사용하는 방법은 크게 어렵지 않지만 구글스�
 
 
 
-
-
-[Setup-Guide](https://github.com/shlifedev/UnityGoogleSheet/wiki/Setup-Guide) 
-
-
-사용 중 발견된 버그나 문제가 있다면 Issue에 등록해주십시오. 감사합니다.
+ 
